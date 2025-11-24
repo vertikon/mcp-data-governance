@@ -11,7 +11,7 @@ import (
 	"math/big"
 	"time"
 
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-data-governance/pkg/logger"
 	"go.uber.org/zap"
 )
 

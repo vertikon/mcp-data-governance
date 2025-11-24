@@ -1,8 +1,8 @@
 package converters
 
 import (
-	templatev1 "github.com/vertikon/mcp-hulk/api/generated/go/template/v1"
-	"github.com/vertikon/mcp-hulk/internal/application/dtos"
+	templatev1 "github.com/vertikon/mcp-data-governance/api/generated/go/template/v1"
+	"github.com/vertikon/mcp-data-governance/internal/application/dtos"
 )
 
 // ToProtoCreateTemplateRequest converts DTO to protobuf request

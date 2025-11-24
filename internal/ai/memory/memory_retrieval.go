@@ -6,7 +6,7 @@ import (
 	"sort"
 	"time"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
+	"github.com/vertikon/mcp-data-governance/internal/domain/entities"
 )
 
 // RetrievalStrategy defines how to retrieve memories
